@@ -170,6 +170,11 @@ export const TEAM_MEMBERS: WizardMemberData[] = [
     signatureSpell: 'Audacia Mentis',
     signatureSpellSubtitle: 'The Courage of the Mind',
     closingLine: '“Question what exists. Imagine what doesn\'t. Then find a way to make it real.”',
-    wandSpecs: 'Elder Wand · Basilisk Horn Core'
+    wandSpecs: 'Elder Wand · Basilisk Horn Core',
+
+    socialLinks: {
+      github: 'https://github.com/Tanushree-kavalapure',
+      linkedin: 'https://www.linkedin.com/in/tanushree-kavalapure-22j19m'
+    }
   }
 ];
